@@ -15,9 +15,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ===================================================================
-       SEO — META TAG DASAR (murni HTML <meta>, tanpa JSON/JSON-LD)
+       SEO — META TAG DASAR (murni HTML <meta>, tanpa JSON)
        Semua tag di bawah ini berformat baku agar mudah dibaca
-      oleh crawler Google, Bing, dan mesin pencari lainnya.
+       oleh crawler Google, Bing, dan mesin pencari lainnya.
+       Structured Data (JSON-LD) diletakkan TERPISAH di akhir <head>
+       pada bagian "SEO — JSON-LD STRUCTURED DATA".
   ==================================================================== -->
 
   <!-- 1) Judul & Deskripsi Utama (WEB STANDARD)
@@ -104,6 +106,204 @@
 
   <!-- CSS kita sendiri (selalu diletakkan setelah Bootstrap) -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- ===================================================================
+       SEO — JSON-LD STRUCTURED DATA (Schema.org)
+       Membantu Google menampilkan Rich Results (situs, artikel, penulis,
+       dan breadcrumb). Terpisah dari meta tag HTML di atas.
+       GANTI tanggal datePublished/dateModified sesuai waktu rilis asli.
+  ==================================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#website",
+        "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/",
+        "name": "Jejak 6 Agama di Nusantara",
+        "alternateName": "Sejarah Kedatangan 6 Agama Indonesia",
+        "description": "Website edukatif tentang sejarah kedatangan 6 agama di Indonesia: Islam, Kristen Protestan, Katolik, Hindu, Buddha, dan Khonghucu.",
+        "inLanguage": "id-ID",
+        "publisher": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#person" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#webpage",
+        "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/",
+        "name": "Jejak 6 Agama di Nusantara — Sejarah Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu",
+        "description": "Sejarah lengkap 6 agama di Indonesia: Islam, Kristen Protestan, Katolik, Hindu, Buddha, dan Khonghucu. Lengkap dengan tuhan, kitab suci, teori kedatangan, tujuan, strategi penyebaran, dan daerah mayoritas.",
+        "isPartOf": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#website" },
+        "about": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#article" },
+        "inLanguage": "id-ID",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#primaryimage",
+          "url": "https://raw.githubusercontent.com/habibmuzakkipiliang/HM_Initial_Profile_Github/refs/heads/main/HM_Profile_Github.png",
+          "width": 1200,
+          "height": 630
+        },
+        "breadcrumb": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#breadcrumb" },
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#article",
+        "isPartOf": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#webpage" },
+        "mainEntityOfPage": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#webpage" },
+        "headline": "Jejak 6 Agama di Nusantara: Dari Kapal Dagang, Kitab Suci, Hingga Rumah Bersama Bernama Indonesia",
+        "description": "Sejarah lengkap 6 agama di Indonesia: Islam, Kristen Protestan, Katolik, Hindu, Buddha, dan Khonghucu. Lengkap dengan tuhan, kitab suci, teori kedatangan, tujuan, strategi penyebaran, dan daerah mayoritas.",
+        "articleSection": "Sejarah",
+        "inLanguage": "id-ID",
+        "image": "https://raw.githubusercontent.com/habibmuzakkipiliang/HM_Initial_Profile_Github/refs/heads/main/HM_Profile_Github.png",
+        "author": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#person" },
+        "publisher": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#person" },
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "about": [
+          { "@type": "Thing", "name": "Islam" },
+          { "@type": "Thing", "name": "Kristen Protestan" },
+          { "@type": "Thing", "name": "Katolik" },
+          { "@type": "Thing", "name": "Hindu" },
+          { "@type": "Thing", "name": "Buddha" },
+          { "@type": "Thing", "name": "Khonghucu" }
+        ],
+        "keywords": "sejarah 6 agama Indonesia, Islam, Kristen Protestan, Katolik, Hindu, Buddha, Khonghucu, toleransi"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#person",
+        "name": "Habib Muzakki Piliang",
+        "jobTitle": "Aspiring Front-End & Full-Stack Developer",
+        "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/",
+        "sameAs": [
+          "https://github.com/habibmuzakkipiliang",
+          "https://www.linkedin.com/in/habib-muzakki-piliang/",
+          "https://www.instagram.com/habib_muzakki_piliang/"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sejarah 6 Agama di Indonesia"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#religionlist",
+        "name": "Daftar 6 Agama Resmi di Indonesia",
+        "description": "Enam agama resmi yang diakui di Indonesia beserta tautan penjelasannya.",
+        "numberOfItems": 6,
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Agama Islam",
+            "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#islam"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Agama Kristen Protestan",
+            "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#protestan"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Agama Katolik",
+            "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#katolik"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Agama Hindu",
+            "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#hindu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Agama Buddha",
+            "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#buddha"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Agama Khonghucu",
+            "url": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#khonghucu"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#faq",
+        "isPartOf": { "@id": "https://sejarah-kedatangan-6-agama-indonesia.vercel.app/#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Apa saja 6 agama resmi yang diakui di Indonesia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enam agama resmi yang diakui di Indonesia adalah Islam, Kristen Protestan, Katolik, Hindu, Buddha, dan Khonghucu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Agama apa yang paling banyak dianut di Indonesia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Islam adalah agama mayoritas di Indonesia dengan 251,26 juta jiwa atau sekitar 87,15% dari total penduduk, menurut Data Kependudukan Bersih Semester II 2025 (Ditjen Dukcapil Kemendagri dan Databoks Katadata)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana sejarah masuknya agama-agama ke Nusantara?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keenam agama masuk ke Nusantara melalui jalur perdagangan maritim, diplomasi kerajaan, pendidikan, pelayanan sosial, hingga akulturasi budaya, dan tidak menghapus budaya asli Nusantara."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Di mana mayoritas pemeluk agama Hindu, Katolik, dan Kristen Protestan di Indonesia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mayoritas pemeluk Hindu berada di Bali, mayoritas Katolik di Nusa Tenggara Timur (NTT), serta mayoritas Kristen Protestan di Papua dan Tapanuli."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apa kitab suci agama Khonghucu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kitab suci agama Khonghucu adalah Kitab Si Shu (Kitab Yang Empat) dan Kitab Wu Jing (Kitab Yang Lima)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apa nama tempat ibadah agama Khonghucu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tempat ibadah agama Khonghucu disebut Klenteng atau Litang."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
